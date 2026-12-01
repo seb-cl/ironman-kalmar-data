@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:46:13.705660",
+  "generated_at": "2026-12-01T11:20:51.229622",
   "version": "3.106",
   "script_hash": "5c3141dff1ad",
   "scan_hours": 72,
@@ -152,6 +152,54 @@
           "avg_hr": 151,
           "max_hr": 152,
           "avg_cadence": 84.0,
+          "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i216874578",
+      "date": "2026-12-01",
+      "type": "Run",
+      "name": "Badung Running",
+      "interval_summary": [
+        "3x 6m26s 140bpm",
+        "1x 3m31s 148bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "386s@140bpm86rpm",
+          "duration_secs": 396,
+          "avg_hr": 132,
+          "max_hr": 150,
+          "avg_cadence": 86.138885,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "386s@140bpm86rpm",
+          "duration_secs": 377,
+          "avg_hr": 144,
+          "max_hr": 150,
+          "avg_cadence": 84.36074,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "386s@140bpm86rpm",
+          "duration_secs": 386,
+          "avg_hr": 145,
+          "max_hr": 154,
+          "avg_cadence": 86.17616,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "211s@148bpm85rpm",
+          "duration_secs": 211,
+          "avg_hr": 148,
+          "max_hr": 153,
+          "avg_cadence": 84.98104,
           "zone": 2
         }
       ]
