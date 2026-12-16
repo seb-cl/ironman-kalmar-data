@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:41:43.941858",
+  "generated_at": "2026-12-16T17:35:37.128534",
   "version": "3.106",
   "script_hash": "5c3141dff1ad",
   "scan_hours": 72,
@@ -327,6 +327,36 @@
           "avg_hr": 169,
           "max_hr": 173,
           "avg_cadence": 83.5,
+          "zone": 4
+        }
+      ]
+    },
+    {
+      "activity_id": "i223433924",
+      "date": "2026-12-16",
+      "type": "Run",
+      "name": "Bad Lausick Running",
+      "interval_summary": [
+        "1x 4m22s 165bpm",
+        "1x 3m28s 170bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "262s@165bpm89rpm",
+          "duration_secs": 262,
+          "avg_hr": 165,
+          "max_hr": 174,
+          "avg_cadence": 88.5,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "208s@170bpm88rpm",
+          "duration_secs": 208,
+          "avg_hr": 170,
+          "max_hr": 178,
+          "avg_cadence": 87.77404,
           "zone": 4
         }
       ]
