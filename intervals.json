@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:31:00.782663",
+  "generated_at": "2026-12-17T16:55:43.022717",
   "version": "3.106",
   "script_hash": "5c3141dff1ad",
   "scan_hours": 72,
@@ -358,6 +358,130 @@
           "max_hr": 178,
           "avg_cadence": 87.77404,
           "zone": 4
+        }
+      ]
+    },
+    {
+      "activity_id": "i223955547",
+      "date": "2026-12-17",
+      "type": "Ride",
+      "name": "Bad Lausick Road Cycling",
+      "interval_summary": [
+        "1x 14s 286w",
+        "2x 11s 266w",
+        "1x 37s 325w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 684,
+          "avg_power": 115,
+          "max_power": 270,
+          "avg_hr": 103,
+          "max_hr": 128,
+          "avg_cadence": 69.8516,
+          "zone": 2,
+          "training_load": 7.648482
+        },
+        {
+          "type": "WORK",
+          "label": "14s@286w73rpm",
+          "duration_secs": 14,
+          "avg_power": 286,
+          "max_power": 354,
+          "avg_hr": 124,
+          "max_hr": 128,
+          "avg_cadence": 72.71429,
+          "zone": 7,
+          "training_load": 0.61926806,
+          "decoupling": -7.8629956
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1425,
+          "avg_power": 126,
+          "max_power": 301,
+          "avg_hr": 114,
+          "max_hr": 137,
+          "avg_cadence": 72.25891,
+          "zone": 2,
+          "training_load": 24.755213,
+          "decoupling": 11.944331
+        },
+        {
+          "type": "WORK",
+          "label": "11s@266w87rpm",
+          "duration_secs": 11,
+          "avg_power": 258,
+          "max_power": 326,
+          "avg_hr": 99,
+          "max_hr": 106,
+          "avg_cadence": 83.0,
+          "zone": 7,
+          "training_load": 0.08769133,
+          "decoupling": -20.755972
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 62,
+          "avg_power": 99,
+          "max_power": 275,
+          "avg_hr": 110,
+          "max_hr": 116,
+          "avg_cadence": 62.419353,
+          "zone": 2,
+          "training_load": 1.1959877,
+          "decoupling": 12.922591
+        },
+        {
+          "type": "WORK",
+          "label": "11s@266w87rpm",
+          "duration_secs": 11,
+          "avg_power": 273,
+          "max_power": 380,
+          "avg_hr": 113,
+          "max_hr": 120,
+          "avg_cadence": 90.09091,
+          "zone": 7,
+          "training_load": 0.16113552,
+          "decoupling": 26.368382
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 416,
+          "avg_power": 140,
+          "max_power": 335,
+          "avg_hr": 122,
+          "max_hr": 135,
+          "avg_cadence": 76.08173,
+          "zone": 3,
+          "training_load": 9.709877,
+          "decoupling": 3.231261
+        },
+        {
+          "type": "WORK",
+          "label": "37s@325w88rpm",
+          "duration_secs": 37,
+          "avg_power": 325,
+          "max_power": 446,
+          "avg_hr": 135,
+          "max_hr": 146,
+          "avg_cadence": 87.51351,
+          "zone": 7,
+          "training_load": 2.8549383,
+          "decoupling": 13.854052
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 142,
+          "avg_power": 98,
+          "max_power": 323,
+          "avg_hr": 132,
+          "max_hr": 151,
+          "avg_cadence": 63.74286,
+          "zone": 2,
+          "training_load": 4.664903,
+          "decoupling": -21.619596
         }
       ]
     }
