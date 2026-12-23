@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T00:59:00.061869",
+  "generated_at": "2026-12-23T14:30:48.388012",
   "source": "Intervals.icu API",
   "sync_version": "3.106",
   "script_hash": "5c3141dff1ad",
   "data_range": {
     "earliest": "2026-04-14",
-    "latest": "2026-12-21",
+    "latest": "2026-12-23",
     "total_months": 8
   },
   "ftp_timeline": [
@@ -88,23 +88,23 @@
   ],
   "summaries": {
     "90d": {
-      "avg_weekly_tss": 94.0,
+      "avg_weekly_tss": 95.0,
       "avg_weekly_hours": 3.4,
       "ctl_start": 24.4,
       "ctl_end": 12.6,
-      "total_activities": 47,
-      "rest_days": 43,
+      "total_activities": 48,
+      "rest_days": 42,
       "hard_days": 4
     },
     "180d": {
-      "avg_weekly_tss": 198.0,
+      "avg_weekly_tss": 199.0,
       "avg_weekly_hours": 4.4,
       "ctl_start": 22.5,
       "ctl_end": 12.6,
       "weeks_tracked": 27
     },
     "1y": {
-      "avg_monthly_tss": 663.0,
+      "avg_monthly_tss": 664,
       "ctl_peak": 40.4,
       "ctl_low": 1.8,
       "months_tracked": 13
@@ -4029,13 +4029,13 @@
     },
     {
       "date": "2026-12-23",
-      "total_hours": 0.0,
-      "total_tss": 0,
-      "activity_count": 0,
-      "activity_types": "Rest",
+      "total_hours": 0.63,
+      "total_tss": 7,
+      "activity_count": 1,
+      "activity_types": "WeightTraining",
       "ctl": 12.576143,
-      "atl": 13.656065,
-      "tsb": -1.1,
+      "atl": 14.58792,
+      "tsb": -2.0,
       "hrv": null,
       "rhr": null,
       "sleep_hours": null,
@@ -4043,8 +4043,8 @@
       "sleep_quality": null,
       "sleep_score": null,
       "weight_kg": null,
-      "is_hard_day": null,
-      "intensity_basis": null,
+      "is_hard_day": false,
+      "intensity_basis": "hr",
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -4961,17 +4961,17 @@
     },
     {
       "week_start": "2026-12-21",
-      "total_hours": 0.67,
-      "total_tss": 3,
+      "total_hours": 1.3,
+      "total_tss": 10,
       "primary_sport": "strength",
-      "primary_sport_tss": 3.0,
+      "primary_sport_tss": 10.0,
       "sport_tss_breakdown": {
-        "strength": 3.0
+        "strength": 10.0
       },
-      "activity_count": 1,
+      "activity_count": 2,
       "ctl_end": 12.6,
-      "atl_end": 13.7,
-      "tsb_end": -1.1,
+      "atl_end": 14.6,
+      "tsb_end": -2.0,
       "ramp_rate": 0.11,
       "avg_hrv": null,
       "avg_rhr": null,
@@ -4988,7 +4988,7 @@
       "weight_kg": null,
       "monotony": null,
       "intensity_basis_breakdown": null,
-      "acwr": 0.02,
+      "acwr": 0.07,
       "phase_detected": null
     }
   ],
@@ -5223,17 +5223,17 @@
     },
     {
       "month": "2026-12",
-      "total_hours": 12.61,
-      "total_tss": 392,
-      "activity_count": 19,
+      "total_hours": 13.24,
+      "total_tss": 399,
+      "activity_count": 20,
       "ctl_peak": 14.0,
       "ctl_low": 10.8,
       "ctl_end": 12.6,
       "avg_hrv": null,
       "avg_rhr": null,
-      "z1_z2_pct": 88.0,
-      "z3_pct": 7.5,
-      "z4_plus_pct": 4.6,
+      "z1_z2_pct": 88.5,
+      "z3_pct": 7.1,
+      "z4_plus_pct": 4.4,
       "hard_days_avg_per_week": 0.6,
       "longest_ride_hours": 1.63,
       "avg_weight_kg": null,
