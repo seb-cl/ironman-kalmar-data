@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:57:51.671421",
+  "generated_at": "2027-01-02T15:49:53.865782",
   "source": "Intervals.icu API",
   "sync_version": "3.106",
   "script_hash": "5c3141dff1ad",
@@ -90,18 +90,18 @@
     "90d": {
       "avg_weekly_tss": 101.0,
       "avg_weekly_hours": 3.4,
-      "ctl_start": 22.0,
-      "ctl_end": 14.4,
+      "ctl_start": 21.5,
+      "ctl_end": 14.0,
       "total_activities": 47,
       "rest_days": 43,
       "hard_days": 4
     },
     "180d": {
-      "avg_weekly_tss": 190.0,
-      "avg_weekly_hours": 4.2,
-      "ctl_start": 30.5,
-      "ctl_end": 14.4,
-      "weeks_tracked": 27
+      "avg_weekly_tss": 177.0,
+      "avg_weekly_hours": 4.0,
+      "ctl_start": 35.5,
+      "ctl_end": 14.0,
+      "weeks_tracked": 26
     },
     "1y": {
       "avg_monthly_tss": 687,
@@ -111,50 +111,6 @@
     }
   },
   "daily_90d": [
-    {
-      "date": "2026-10-04",
-      "total_hours": 0.0,
-      "total_tss": 0,
-      "activity_count": 0,
-      "activity_types": "Rest",
-      "ctl": 22.000195,
-      "atl": 14.025517,
-      "tsb": 8.0,
-      "hrv": 39.13854,
-      "rhr": 54,
-      "sleep_hours": 5.67,
-      "sleep_formatted": "5h40m",
-      "sleep_quality": 2,
-      "sleep_score": 75.0,
-      "weight_kg": 81.3,
-      "is_hard_day": null,
-      "intensity_basis": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": 94.0,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": 13.2421875,
-      "body_fat_pct": 20.8,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": 44.0
-    },
     {
       "date": "2026-10-05",
       "total_hours": 0.0,
@@ -4070,45 +4026,53 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2027-01-02",
+      "total_hours": 0.0,
+      "total_tss": 0,
+      "activity_count": 0,
+      "activity_types": "Rest",
+      "ctl": 14.046122,
+      "atl": 16.28199,
+      "tsb": -2.2,
+      "hrv": null,
+      "rhr": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "weight_kg": null,
+      "is_hard_day": null,
+      "intensity_basis": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "weekly_180d": [
-    {
-      "week_start": "2026-06-29",
-      "total_hours": 8.72,
-      "total_tss": 503,
-      "primary_sport": "cycling",
-      "primary_sport_tss": 358.0,
-      "sport_tss_breakdown": {
-        "run": 133.0,
-        "cycling": 358.0
-      },
-      "activity_count": 5,
-      "ctl_end": 30.5,
-      "atl_end": 74.6,
-      "tsb_end": -44.1,
-      "ramp_rate": 8.04,
-      "avg_hrv": 46.0,
-      "avg_rhr": 52.4,
-      "avg_sleep_hours": 6.73,
-      "z1_z2_pct": 66.1,
-      "z3_pct": 18.2,
-      "z4_plus_pct": 15.6,
-      "hard_days": 1,
-      "longest_ride_hours": 5.55,
-      "avg_feel": 2.5,
-      "feel_count": 2,
-      "avg_rpe": 6,
-      "rpe_count": 2,
-      "weight_kg": null,
-      "monotony": 0.54,
-      "intensity_basis_breakdown": {
-        "power": 0,
-        "hr": 0
-      },
-      "acwr": null,
-      "phase_detected": null
-    },
     {
       "week_start": "2026-07-06",
       "total_hours": 9.23,
@@ -4143,7 +4107,7 @@
         "hr": 0
       },
       "acwr": null,
-      "phase_detected": "Build"
+      "phase_detected": null
     },
     {
       "week_start": "2026-07-13",
@@ -4179,7 +4143,7 @@
         "hr": 0
       },
       "acwr": null,
-      "phase_detected": "Build"
+      "phase_detected": "Base"
     },
     {
       "week_start": "2026-07-20",
@@ -4214,8 +4178,8 @@
         "power": 0,
         "hr": 0
       },
-      "acwr": 1.21,
-      "phase_detected": "Build"
+      "acwr": null,
+      "phase_detected": "Base"
     },
     {
       "week_start": "2026-07-27",
@@ -4967,10 +4931,10 @@
         "run": 66.0
       },
       "activity_count": 2,
-      "ctl_end": 14.4,
-      "atl_end": 18.8,
-      "tsb_end": -4.4,
-      "ramp_rate": 2.39,
+      "ctl_end": 14.0,
+      "atl_end": 16.3,
+      "tsb_end": -2.2,
+      "ramp_rate": -0.84,
       "avg_hrv": null,
       "avg_rhr": null,
       "avg_sleep_hours": null,
@@ -5225,8 +5189,8 @@
       "total_tss": 0,
       "activity_count": 0,
       "ctl_peak": 14.4,
-      "ctl_low": 14.4,
-      "ctl_end": 14.4,
+      "ctl_low": 14.0,
+      "ctl_end": 14.0,
       "avg_hrv": null,
       "avg_rhr": null,
       "z1_z2_pct": null,
@@ -5235,8 +5199,8 @@
       "hard_days_avg_per_week": 0.0,
       "longest_ride_hours": 0.0,
       "avg_weight_kg": null,
-      "dominant_phase": "Unknown",
-      "days_with_data": 1
+      "dominant_phase": "Maintenance",
+      "days_with_data": 2
     }
   ],
   "monthly_2y": [],
